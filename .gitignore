@@ -1,0 +1,15 @@
+# Course materials and personal study data
+*.pptx
+*.ppt
+*.pdf
+*.docx
+*.doc
+*.txt
+*.md
+!README.md
+*.csv
+*.xlsx
+*.xls
+*.zip
+.DS_Store
+Thumbs.db
